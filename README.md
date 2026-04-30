@@ -1,1 +1,1 @@
-# Exercicio-1-JavaScript
+# Ejercicio-1-JavaScript
