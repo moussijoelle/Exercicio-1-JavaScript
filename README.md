@@ -1,27 +1,26 @@
-﻿# Ejercicio 1 — operaciones básicas
+# Ejercicio 1 — suma, resta, multiplica y divide
 
-Introduce dos números y calcula suma, resta, multiplicación y división.
+Dos números entrantes; la página te enseña las cuatro operaciones de golpe.
 
 ## Qué hace
 
-- Dos inputs numéricos
-- Muestra las cuatro operaciones al calcular
+- Campos A y B
+- Muestra suma, resta, multiplicación y división
 - Guía en `guide-exercice1.html`
 
 ## Cómo probarlo
 
-Abre `index.html` o la demo.
+Abre `index.html`.
 
 Demo: https://moussijoelle.github.io/Exercicio-1-JavaScript/
 
 ## Cómo lo construí
 
-- HTML + JavaScript (`app.js`)
-- Assets de apoyo en `assets/`
+`app.js` lee los inputs y pinta el resultado en cada párrafo. Primeros pasos de JS en el DOM.
 
 ## Cómo verificarlo
 
-Sin tests. Pruebo varios pares de números, incluida la división.
+Pruebo números normales y una división (cuidado con el 0).
 
 ---
 
